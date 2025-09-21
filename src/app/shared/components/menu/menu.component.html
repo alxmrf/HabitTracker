@@ -1,0 +1,11 @@
+<nav>
+  <div style="visibility: hidden;" >
+    <button>
+      <h1>home</h1>
+    </button>
+
+    <li *ngFor="let item of routingList">
+      <a [href]="item.path">{{ item.label }}</a>
+    </li>
+  </div>
+</nav>

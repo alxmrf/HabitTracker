@@ -1,0 +1,24 @@
+<div
+  style="width: 66%; height: 20%; border: 3px solid black; border-radius: 10px; display: flex; "
+>
+  <div style="display: flex; justify-content: center; width: fit-content; flex-direction: column; text-align: center;">
+    <img
+      src="../../../assets/download.png"
+      alt=""
+      style="
+        border-radius: 50%;
+        border: 2px black solid;
+        margin-top: 2rem;
+        margin-left: 1rem;
+      "
+    />
+    <p style="font-size: larger; font-weight: bold;">Habit</p>
+  </div>
+
+  <div style="width: 60%; height:50%; margin-top: 2rem; margin-left: 2rem; display: flex; gap: 5px;">
+    <ng-container *ngFor="let day of frequency">
+        <div style="width: 20px; height: 20px; background-color: blueviolet; border: 1px black solid;" *ngIf="day.done==true"></div>
+        <div style="width: 20px; height: 20px; background-color: transparent; border: 1px black solid;" *ngIf="day.done==false"></div>
+    </ng-container>
+  </div>
+</div>
